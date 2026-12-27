@@ -11,9 +11,9 @@ class LocalUserRepositoryImpl @Inject constructor(
 ) : LocalUserRepository {
     override fun getCurrentUser(): Flow<LocalUser?> = dao.getCurrentUser()
 
-    override suspend fun saveUser(user: LocalUser) {
+    override suspend fun saveUser(localUser: LocalUser) {
         dao.deleteAll()
-        dao.add(user)
+        dao.insertUser(localUser)
     }
 
     override suspend fun deleteAll() = dao.deleteAll()

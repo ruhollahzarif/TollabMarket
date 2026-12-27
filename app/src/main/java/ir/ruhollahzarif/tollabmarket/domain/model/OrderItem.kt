@@ -4,5 +4,5 @@ data class OrderItem(
     var id: Long = 0,
     var order: Order? = null,
     var product: Product = Product(),
-    var quantity: Long = 0
+    var quantity: Int = 0
     )

@@ -26,8 +26,8 @@ interface OrderApi {
         @Header("Authorization") token: String
     ): ApiResponse<Order>
 
-    @POST("order/gotoPayment")
-    suspend fun gotoPayment(
+    @POST("order/goToPayment")
+    suspend fun goToPayment(
         @Body order: Order
     ): ApiResponse<String>
 

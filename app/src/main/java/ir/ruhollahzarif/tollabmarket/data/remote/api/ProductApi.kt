@@ -18,6 +18,13 @@ interface ProductApi {
         @Path("id") id: Long
     ): ApiResponse<Product>
 
+    @GET("product/category/{id}")
+    fun getProductsByCategoryId(
+        @Path("id") id: Long,
+        @Query("pageNumber") pageNumber: Int,
+        @Query("pageSize") pageSize: Int
+    ): ApiResponse<PageData<Product>>
+
     @GET("product/search/{string}")
     suspend fun searchProductByName(
         @Path("string") string: String,

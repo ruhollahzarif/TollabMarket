@@ -13,5 +13,5 @@ interface OrderRepository {
     ): RepositoryResult<PageData<Order>>
 
     suspend fun getOrderById(id: Long, token: String): RepositoryResult<Order>
-    suspend fun gotoPayment(order: Order): RepositoryResult<String>
+    suspend fun goToPayment(order: Order): RepositoryResult<String>
 }

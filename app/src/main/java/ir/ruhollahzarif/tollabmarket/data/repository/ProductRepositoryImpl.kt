@@ -1,5 +1,6 @@
 ﻿package ir.ruhollahzarif.tollabmarket.data.repository
 
+import android.R.attr.name
 import ir.ruhollahzarif.tollabmarket.data.remote.api.ProductApi
 import ir.ruhollahzarif.tollabmarket.domain.model.Product
 import ir.ruhollahzarif.tollabmarket.domain.repository.ProductRepository
@@ -13,6 +14,14 @@ class ProductRepositoryImpl @Inject constructor(
 
     override suspend fun getProductById(id: Long): RepositoryResult<Product> =
         safeApiCall { api.getProductById(id) }
+
+    override suspend fun getProductsByCategoryId(
+        id: Long,
+        pageNumber: Int,
+        pageSize: Int
+    ): RepositoryResult<PageData<Product>> = safeApiCall {
+        api.getProductsByCategoryId(id, pageNumber, pageSize)
+    }
 
     override suspend fun searchProductByName(
         name: String,

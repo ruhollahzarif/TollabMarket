@@ -2,7 +2,7 @@ package ir.ruhollahzarif.tollabmarket.domain.repository
 
 import ir.ruhollahzarif.tollabmarket.domain.model.User
 import ir.ruhollahzarif.tollabmarket.domain.result.RepositoryResult
-import ir.ruhollahzarif.tollabmarket.domain.result.UserSession
+import ir.ruhollahzarif.tollabmarket.domain.model.UserSession
 
 interface UserRepository {
     suspend fun getProfile(token: String): RepositoryResult<User>

@@ -15,5 +15,6 @@ data class Order (
     var custom: String = "",
     var feeType: String = "",
     var fee: Int = 0,
-    var user: User? = null,
+    var user: User = User(),
+    var orderItems: List<OrderItem> = emptyList()
     )

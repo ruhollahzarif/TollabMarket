@@ -6,7 +6,7 @@ import ir.ruhollahzarif.tollabmarket.data.remote.dto.UserDto
 import ir.ruhollahzarif.tollabmarket.domain.model.User
 import ir.ruhollahzarif.tollabmarket.domain.repository.UserRepository
 import ir.ruhollahzarif.tollabmarket.domain.result.RepositoryResult
-import ir.ruhollahzarif.tollabmarket.domain.result.UserSession
+import ir.ruhollahzarif.tollabmarket.domain.model.UserSession
 import javax.inject.Inject
 
 class UserRepositoryImpl @Inject constructor(

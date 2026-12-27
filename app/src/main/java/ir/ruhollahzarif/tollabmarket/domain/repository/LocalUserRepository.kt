@@ -5,6 +5,6 @@ import kotlinx.coroutines.flow.Flow
 
 interface LocalUserRepository {
     fun getCurrentUser(): Flow<LocalUser?>
-    suspend fun saveUser(user: LocalUser)
+    suspend fun saveUser(localUser: LocalUser)
     suspend fun deleteAll()
 }

@@ -10,7 +10,7 @@ import kotlinx.coroutines.flow.Flow
 interface UserDao {
 
     @Insert
-    suspend fun add(data: LocalUser)
+    suspend fun insertUser(data: LocalUser)
 
     @Query("SELECT * FROM LocalUser limit 1")
     fun getCurrentUser(): Flow<LocalUser?>

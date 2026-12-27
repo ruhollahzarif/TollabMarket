@@ -1,7 +1,5 @@
 package ir.ruhollahzarif.tollabmarket.domain.result
 
-import ir.ruhollahzarif.tollabmarket.domain.model.User
-
 data class RepositoryResult<T>(
     val data: T? = null,
     val status: Int = 1,
@@ -16,11 +14,6 @@ data class RepositoryResult<T>(
         message = message
     )
 }
-
-data class UserSession(
-    val user: User,
-    val token: String
-)
 
 data class PageData<T>(
     val content: List<T> = emptyList(),

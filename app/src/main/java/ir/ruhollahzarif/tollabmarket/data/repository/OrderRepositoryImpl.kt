@@ -23,8 +23,8 @@ class OrderRepositoryImpl @Inject constructor(
     override suspend fun getOrderById(id: Long, token: String): RepositoryResult<Order> =
         safeApiCall { api.getOrderById(id, prepareToken(token)) }
 
-    override suspend fun gotoPayment(order: Order): RepositoryResult<String> =
-        safeApiCall { api.gotoPayment(order) }
+    override suspend fun goToPayment(order: Order): RepositoryResult<String> =
+        safeApiCall { api.goToPayment(order) }
 
 }
 
